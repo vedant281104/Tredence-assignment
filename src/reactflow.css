@@ -1,0 +1,11 @@
+.react-flow {
+  background: #ffffff !important;
+}
+
+.react-flow__node {
+  color: #000 !important;
+}
+
+.react-flow__controls {
+  background: #fff !important;
+}

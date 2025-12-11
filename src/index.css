@@ -1,0 +1,36 @@
+/* Reset dark theme overrides */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f5f5 !important;
+  color: #000 !important;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  height: 100vh;
+}
+
+/* Sidebar styles */
+aside {
+  background: #ffffff;
+  color: #000;
+}
+
+/* Node type buttons */
+aside div {
+  background: #fff !important;
+  color: #000 !important;
+  border: 1px solid #ccc !important;
+}
+
+/* Form panel */
+div {
+  color: #000;
+}
+
+/* Simulation log */
+pre {
+  background: #fff !important;
+  color: #333 !important;
+}
